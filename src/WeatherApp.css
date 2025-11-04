@@ -10,7 +10,6 @@
 
 .weather-app{
     text-align: center;
-    place-items: center;
     margin: 0 auto;
     background-color: green;
 }
