@@ -1,0 +1,16 @@
+/* .weather-app{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  text-align: center;
+  background-color: #121212;
+} */
+
+.weather-app{
+    text-align: center;
+    place-items: center;
+    margin: 0 auto;
+    background-color: green;
+}
