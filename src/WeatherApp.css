@@ -1,15 +1,18 @@
-/* .weather-app{
+.weather-app {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  min-height: 100vh; 
-  text-align: center;
-  background-color: #121212;
-} */
-
-.weather-app{
+   background: linear-gradient(to right,#74ebd5,#ACB6E5);
+  color: white;
+  border-radius: 10px;
+  padding: 30px;
+  width: 400px;
+  height: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+/* .weather-app{
     text-align: center;
     margin: 0 auto;
     background-color: green;
-}
+} */
